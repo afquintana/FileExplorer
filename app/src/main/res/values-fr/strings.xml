@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FileExplorer</string>
+    <string name="choose_folder">Choisir un dossier</string>
+    <string name="choose_folder_body">Choisissez un dossier pour parcourir les fichiers. FileExplorer mémorisera le dernier dossier ouvert.</string>
+    <string name="browse_folder">Parcourir le dossier</string>
+    <string name="change_folder">Changer de dossier</string>
+    <string name="current_folder">Dossier actuel</string>
+    <string name="search_hint">Rechercher des fichiers</string>
+    <string name="clear_search">Effacer la recherche</string>
+    <string name="back">Retour</string>
+    <string name="files_count">%1$d éléments</string>
+    <string name="folder_empty">Ce dossier est vide.</string>
+    <string name="no_results">Aucun fichier ne correspond à votre recherche.</string>
+    <string name="copy">Copier</string>
+    <string name="cut">Couper</string>
+    <string name="paste">Coller</string>
+    <string name="move">Déplacer</string>
+    <string name="rename">Renommer</string>
+    <string name="share">Partager</string>
+    <string name="open_with">Ouvrir avec</string>
+    <string name="paste_here">Coller ici</string>
+    <string name="cancel">Annuler</string>
+    <string name="confirm">Confirmer</string>
+    <string name="retry">Réessayer</string>
+    <string name="loading">Chargement</string>
+    <string name="error_title">Une erreur s’est produite</string>
+    <string name="rename_file">Renommer</string>
+    <string name="rename_hint">Nouveau nom</string>
+    <string name="action_menu_title">Actions pour %1$s</string>
+    <string name="pending_copy">Prêt à copier %1$s</string>
+    <string name="pending_cut">Prêt à couper %1$s</string>
+    <string name="pending_move">Choisissez une destination pour %1$s</string>
+    <string name="copied">Fichier copié.</string>
+    <string name="moved">Fichier déplacé.</string>
+    <string name="renamed">Fichier renommé.</string>
+    <string name="operation_failed">L’opération a échoué.</string>
+    <string name="folder">Dossier</string>
+    <string name="file">Fichier</string>
+    <string name="unknown_size">Taille inconnue</string>
+    <string name="bytes">%1$d B</string>
+    <string name="kilobytes">%1$.1f Ko</string>
+    <string name="megabytes">%1$.1f Mo</string>
+    <string name="gigabytes">%1$.1f Go</string>
+</resources>

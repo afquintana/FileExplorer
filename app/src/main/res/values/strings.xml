@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FileExplorer</string>
+    <string name="choose_folder">Choose folder</string>
+    <string name="choose_folder_body">Pick a folder to browse files. FileExplorer will remember the last folder you opened.</string>
+    <string name="browse_folder">Browse folder</string>
+    <string name="change_folder">Change folder</string>
+    <string name="current_folder">Current folder</string>
+    <string name="search_hint">Search files</string>
+    <string name="clear_search">Clear search</string>
+    <string name="back">Back</string>
+    <string name="files_count">%1$d items</string>
+    <string name="folder_empty">This folder is empty.</string>
+    <string name="no_results">No files match your search.</string>
+    <string name="copy">Copy</string>
+    <string name="cut">Cut</string>
+    <string name="paste">Paste</string>
+    <string name="move">Move</string>
+    <string name="rename">Rename</string>
+    <string name="share">Share</string>
+    <string name="open_with">Open with</string>
+    <string name="paste_here">Paste here</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+    <string name="retry">Retry</string>
+    <string name="loading">Loading</string>
+    <string name="error_title">Something went wrong</string>
+    <string name="rename_file">Rename</string>
+    <string name="rename_hint">New name</string>
+    <string name="action_menu_title">Actions for %1$s</string>
+    <string name="pending_copy">Ready to copy %1$s</string>
+    <string name="pending_cut">Ready to cut %1$s</string>
+    <string name="pending_move">Choose a destination for %1$s</string>
+    <string name="copied">File copied.</string>
+    <string name="moved">File moved.</string>
+    <string name="renamed">File renamed.</string>
+    <string name="operation_failed">Operation failed.</string>
+    <string name="folder">Folder</string>
+    <string name="file">File</string>
+    <string name="unknown_size">Unknown size</string>
+    <string name="bytes">%1$d B</string>
+    <string name="kilobytes">%1$.1f KB</string>
+    <string name="megabytes">%1$.1f MB</string>
+    <string name="gigabytes">%1$.1f GB</string>
+</resources>

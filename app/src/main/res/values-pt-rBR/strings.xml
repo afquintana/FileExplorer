@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FileExplorer</string>
+    <string name="choose_folder">Escolher pasta</string>
+    <string name="choose_folder_body">Escolha uma pasta para navegar pelos arquivos. O FileExplorer lembrará a última pasta aberta.</string>
+    <string name="browse_folder">Navegar na pasta</string>
+    <string name="change_folder">Trocar pasta</string>
+    <string name="current_folder">Pasta atual</string>
+    <string name="search_hint">Pesquisar arquivos</string>
+    <string name="clear_search">Limpar pesquisa</string>
+    <string name="back">Voltar</string>
+    <string name="files_count">%1$d itens</string>
+    <string name="folder_empty">Esta pasta está vazia.</string>
+    <string name="no_results">Nenhum arquivo corresponde à pesquisa.</string>
+    <string name="copy">Copiar</string>
+    <string name="cut">Recortar</string>
+    <string name="paste">Colar</string>
+    <string name="move">Mover</string>
+    <string name="rename">Renomear</string>
+    <string name="share">Compartilhar</string>
+    <string name="open_with">Abrir com</string>
+    <string name="paste_here">Colar aqui</string>
+    <string name="cancel">Cancelar</string>
+    <string name="confirm">Confirmar</string>
+    <string name="retry">Tentar novamente</string>
+    <string name="loading">Carregando</string>
+    <string name="error_title">Algo deu errado</string>
+    <string name="rename_file">Renomear</string>
+    <string name="rename_hint">Novo nome</string>
+    <string name="action_menu_title">Ações para %1$s</string>
+    <string name="pending_copy">Pronto para copiar %1$s</string>
+    <string name="pending_cut">Pronto para recortar %1$s</string>
+    <string name="pending_move">Escolha um destino para %1$s</string>
+    <string name="copied">Arquivo copiado.</string>
+    <string name="moved">Arquivo movido.</string>
+    <string name="renamed">Arquivo renomeado.</string>
+    <string name="operation_failed">A operação falhou.</string>
+    <string name="folder">Pasta</string>
+    <string name="file">Arquivo</string>
+    <string name="unknown_size">Tamanho desconhecido</string>
+    <string name="bytes">%1$d B</string>
+    <string name="kilobytes">%1$.1f KB</string>
+    <string name="megabytes">%1$.1f MB</string>
+    <string name="gigabytes">%1$.1f GB</string>
+</resources>

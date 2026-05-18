@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FileExplorer</string>
+    <string name="choose_folder">फोल्डर चुनें</string>
+    <string name="choose_folder_body">फाइलें देखने के लिए एक फोल्डर चुनें। FileExplorer आखिरी खोला गया फोल्डर याद रखेगा।</string>
+    <string name="browse_folder">फोल्डर ब्राउज करें</string>
+    <string name="change_folder">फोल्डर बदलें</string>
+    <string name="current_folder">मौजूदा फोल्डर</string>
+    <string name="search_hint">फाइलें खोजें</string>
+    <string name="clear_search">खोज साफ करें</string>
+    <string name="back">वापस</string>
+    <string name="files_count">%1$d आइटम</string>
+    <string name="folder_empty">यह फोल्डर खाली है।</string>
+    <string name="no_results">आपकी खोज से कोई फाइल मेल नहीं खाती।</string>
+    <string name="copy">कॉपी</string>
+    <string name="cut">कट</string>
+    <string name="paste">पेस्ट</string>
+    <string name="move">मूव</string>
+    <string name="rename">नाम बदलें</string>
+    <string name="share">शेयर</string>
+    <string name="open_with">इसके साथ खोलें</string>
+    <string name="paste_here">यहां पेस्ट करें</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="confirm">पुष्टि करें</string>
+    <string name="retry">फिर कोशिश करें</string>
+    <string name="loading">लोड हो रहा है</string>
+    <string name="error_title">कुछ गलत हुआ</string>
+    <string name="rename_file">नाम बदलें</string>
+    <string name="rename_hint">नया नाम</string>
+    <string name="action_menu_title">%1$s के लिए कार्रवाइयां</string>
+    <string name="pending_copy">%1$s कॉपी करने के लिए तैयार</string>
+    <string name="pending_cut">%1$s कट करने के लिए तैयार</string>
+    <string name="pending_move">%1$s के लिए गंतव्य चुनें</string>
+    <string name="copied">फाइल कॉपी हुई।</string>
+    <string name="moved">फाइल मूव हुई।</string>
+    <string name="renamed">फाइल का नाम बदला गया।</string>
+    <string name="operation_failed">कार्रवाई विफल रही।</string>
+    <string name="folder">फोल्डर</string>
+    <string name="file">फाइल</string>
+    <string name="unknown_size">अज्ञात आकार</string>
+    <string name="bytes">%1$d B</string>
+    <string name="kilobytes">%1$.1f KB</string>
+    <string name="megabytes">%1$.1f MB</string>
+    <string name="gigabytes">%1$.1f GB</string>
+</resources>

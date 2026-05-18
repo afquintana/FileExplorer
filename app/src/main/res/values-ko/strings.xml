@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FileExplorer</string>
+    <string name="choose_folder">폴더 선택</string>
+    <string name="choose_folder_body">파일을 탐색할 폴더를 선택하세요. FileExplorer는 마지막으로 연 폴더를 기억합니다.</string>
+    <string name="browse_folder">폴더 찾아보기</string>
+    <string name="change_folder">폴더 변경</string>
+    <string name="current_folder">현재 폴더</string>
+    <string name="search_hint">파일 검색</string>
+    <string name="clear_search">검색 지우기</string>
+    <string name="back">뒤로</string>
+    <string name="files_count">%1$d개 항목</string>
+    <string name="folder_empty">이 폴더는 비어 있습니다.</string>
+    <string name="no_results">검색과 일치하는 파일이 없습니다.</string>
+    <string name="copy">복사</string>
+    <string name="cut">잘라내기</string>
+    <string name="paste">붙여넣기</string>
+    <string name="move">이동</string>
+    <string name="rename">이름 바꾸기</string>
+    <string name="share">공유</string>
+    <string name="open_with">다음으로 열기</string>
+    <string name="paste_here">여기에 붙여넣기</string>
+    <string name="cancel">취소</string>
+    <string name="confirm">확인</string>
+    <string name="retry">다시 시도</string>
+    <string name="loading">불러오는 중</string>
+    <string name="error_title">문제가 발생했습니다</string>
+    <string name="rename_file">이름 바꾸기</string>
+    <string name="rename_hint">새 이름</string>
+    <string name="action_menu_title">%1$s 작업</string>
+    <string name="pending_copy">%1$s 복사 준비됨</string>
+    <string name="pending_cut">%1$s 잘라내기 준비됨</string>
+    <string name="pending_move">%1$s의 대상 위치를 선택하세요</string>
+    <string name="copied">파일이 복사되었습니다.</string>
+    <string name="moved">파일이 이동되었습니다.</string>
+    <string name="renamed">파일 이름이 변경되었습니다.</string>
+    <string name="operation_failed">작업에 실패했습니다.</string>
+    <string name="folder">폴더</string>
+    <string name="file">파일</string>
+    <string name="unknown_size">알 수 없는 크기</string>
+    <string name="bytes">%1$d B</string>
+    <string name="kilobytes">%1$.1f KB</string>
+    <string name="megabytes">%1$.1f MB</string>
+    <string name="gigabytes">%1$.1f GB</string>
+</resources>

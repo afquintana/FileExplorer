@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FileExplorer</string>
+    <string name="choose_folder">Elegir carpeta</string>
+    <string name="choose_folder_body">Elige una carpeta para explorar archivos. FileExplorer recordará la última carpeta abierta.</string>
+    <string name="browse_folder">Explorar carpeta</string>
+    <string name="change_folder">Cambiar carpeta</string>
+    <string name="current_folder">Carpeta actual</string>
+    <string name="search_hint">Buscar archivos</string>
+    <string name="clear_search">Borrar búsqueda</string>
+    <string name="back">Atrás</string>
+    <string name="files_count">%1$d elementos</string>
+    <string name="folder_empty">Esta carpeta está vacía.</string>
+    <string name="no_results">Ningún archivo coincide con la búsqueda.</string>
+    <string name="copy">Copiar</string>
+    <string name="cut">Cortar</string>
+    <string name="paste">Pegar</string>
+    <string name="move">Mover</string>
+    <string name="rename">Renombrar</string>
+    <string name="share">Compartir</string>
+    <string name="open_with">Abrir con</string>
+    <string name="paste_here">Pegar aquí</string>
+    <string name="cancel">Cancelar</string>
+    <string name="confirm">Confirmar</string>
+    <string name="retry">Reintentar</string>
+    <string name="loading">Cargando</string>
+    <string name="error_title">Algo salió mal</string>
+    <string name="rename_file">Renombrar</string>
+    <string name="rename_hint">Nuevo nombre</string>
+    <string name="action_menu_title">Acciones para %1$s</string>
+    <string name="pending_copy">Listo para copiar %1$s</string>
+    <string name="pending_cut">Listo para cortar %1$s</string>
+    <string name="pending_move">Elige un destino para %1$s</string>
+    <string name="copied">Archivo copiado.</string>
+    <string name="moved">Archivo movido.</string>
+    <string name="renamed">Archivo renombrado.</string>
+    <string name="operation_failed">La operación falló.</string>
+    <string name="folder">Carpeta</string>
+    <string name="file">Archivo</string>
+    <string name="unknown_size">Tamaño desconocido</string>
+    <string name="bytes">%1$d B</string>
+    <string name="kilobytes">%1$.1f KB</string>
+    <string name="megabytes">%1$.1f MB</string>
+    <string name="gigabytes">%1$.1f GB</string>
+</resources>

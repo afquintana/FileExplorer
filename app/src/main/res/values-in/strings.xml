@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FileExplorer</string>
+    <string name="choose_folder">Pilih folder</string>
+    <string name="choose_folder_body">Pilih folder untuk menelusuri file. FileExplorer akan mengingat folder terakhir yang dibuka.</string>
+    <string name="browse_folder">Telusuri folder</string>
+    <string name="change_folder">Ganti folder</string>
+    <string name="current_folder">Folder saat ini</string>
+    <string name="search_hint">Cari file</string>
+    <string name="clear_search">Hapus pencarian</string>
+    <string name="back">Kembali</string>
+    <string name="files_count">%1$d item</string>
+    <string name="folder_empty">Folder ini kosong.</string>
+    <string name="no_results">Tidak ada file yang cocok dengan pencarian.</string>
+    <string name="copy">Salin</string>
+    <string name="cut">Potong</string>
+    <string name="paste">Tempel</string>
+    <string name="move">Pindahkan</string>
+    <string name="rename">Ganti nama</string>
+    <string name="share">Bagikan</string>
+    <string name="open_with">Buka dengan</string>
+    <string name="paste_here">Tempel di sini</string>
+    <string name="cancel">Batal</string>
+    <string name="confirm">Konfirmasi</string>
+    <string name="retry">Coba lagi</string>
+    <string name="loading">Memuat</string>
+    <string name="error_title">Terjadi kesalahan</string>
+    <string name="rename_file">Ganti nama</string>
+    <string name="rename_hint">Nama baru</string>
+    <string name="action_menu_title">Tindakan untuk %1$s</string>
+    <string name="pending_copy">Siap menyalin %1$s</string>
+    <string name="pending_cut">Siap memotong %1$s</string>
+    <string name="pending_move">Pilih tujuan untuk %1$s</string>
+    <string name="copied">File disalin.</string>
+    <string name="moved">File dipindahkan.</string>
+    <string name="renamed">Nama file diganti.</string>
+    <string name="operation_failed">Operasi gagal.</string>
+    <string name="folder">Folder</string>
+    <string name="file">File</string>
+    <string name="unknown_size">Ukuran tidak diketahui</string>
+    <string name="bytes">%1$d B</string>
+    <string name="kilobytes">%1$.1f KB</string>
+    <string name="megabytes">%1$.1f MB</string>
+    <string name="gigabytes">%1$.1f GB</string>
+</resources>
